@@ -1,0 +1,22 @@
+{
+  "name": "one-to-one-web-chat",
+  "version": "1.0.0",
+  "description": "Browser-based one-to-one real-time chat app using Node.js, Express, and WebSockets.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "chat",
+    "websocket",
+    "express",
+    "real-time"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
